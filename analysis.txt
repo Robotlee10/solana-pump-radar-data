@@ -1,0 +1,47 @@
+/home/opc/solana-pump-radar/analyse_radar.py:8: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+  return datetime.datetime.utcfromtimestamp(t).strftime("%Y-%m-%d %H:%M UTC") if t else "-"
+=== SOLANA PUMP RADAR — ANALYSIS ===
+Coverage: 2026-11-28 22:28 UTC -> 2026-11-30 06:58 UTC  (32.5 hours of snapshots)
+Tokens tracked: 53443 | snapshots: 288124 | ever graduated: 4083 (7.64%)
+
+--- How high did tokens get? (peak snapshot mcap per token) ---
+  reached $5,000: 7620 (14.26%)
+  reached $10,000: 3439 (6.43%)
+  reached $25,000: 1581 (2.96%)
+  reached $50,000: 921 (1.72%)
+  reached $100,000: 534 (1.00%)
+  median peak: $2,119 | mean peak: $144,553
+
+--- A_snipe: 53443 opened, 2423 still open, 51020 closed ---
+  ALL closed: win 7918/51020 (15.5%) | avg net +30.78% | median -2.66% | sum +1570595% | best +1710107% | worst -102%
+    TP: n=3490 avg net +758.97%
+    SL: n=13465 avg net -73.03%
+    TIME: n=34065 avg net -2.79%
+    1st half: n=25510 win 15.2% avg net +63.13%
+    2nd half: n=25510 win 15.8% avg net -1.56%
+
+--- B_pregrad: 763 opened, 6 still open, 757 closed ---
+  ALL closed: win 221/757 (29.2%) | avg net -8.26% | median -25.32% | sum -6255% | best +979% | worst -102%
+    TP: n=134 avg net +125.22%
+    SL: n=371 avg net -67.52%
+    TIME: n=252 avg net +7.99%
+    1st half: n=378 win 29.6% avg net -10.89%
+    2nd half: n=379 win 28.8% avg net -5.64%
+
+--- C_grad: 4083 opened, 122 still open, 3961 closed ---
+  ALL closed: win 279/3961 (7.0%) | avg net +522.88% | median -2.00% | sum +2071131% | best +1710108% | worst -102%
+    TP: n=148 avg net +14228.84%
+    SL: n=426 avg net -70.44%
+    TIME: n=3387 avg net -1.40%
+    1st half: n=1980 win 5.9% avg net +865.05%
+    2nd half: n=1981 win 8.2% avg net +180.89%
+
+--- A_snipe FRESH ONLY (created <=2m before entry): 48146 opened, 2365 still open, 45781 closed ---
+  ALL closed: win 7751/45781 (16.9%) | avg net -3.68% | median -4.00% | sum -168686% | best +5124% | worst -102%
+    TP: n=3459 avg net +258.68%
+    SL: n=13413 avg net -73.07%
+    TIME: n=28909 avg net -2.88%
+    1st half: n=22890 win 17.0% avg net -4.53%
+    2nd half: n=22891 win 16.8% avg net -2.84%
+
+=== END ===
