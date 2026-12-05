@@ -1,0 +1,1810 @@
+{
+ "fresh ~0-2m": [
+  {
+   "mint": "6AMKGbvh3Fgj8rkxwKbBz4vXFkJKJeNn1siowLg8pump",
+   "symbol": "LUV",
+   "usd_market_cap": 1745.3453072909294,
+   "ath_market_cap": 1979.7498079064046,
+   "complete": false,
+   "created_timestamp": 1795904376000,
+   "twitter": null
+  },
+  {
+   "mint": "HegtatAozZfHLS3tpGpjAEPdAmUhmfvpXKoNJ4F1pump",
+   "symbol": "PUBG UC",
+   "usd_market_cap": 5279.076818572697,
+   "ath_market_cap": 5279.076818572697,
+   "complete": false,
+   "created_timestamp": 1795904374000,
+   "twitter": null
+  },
+  {
+   "mint": "7ivBELHX6qige5sNXnqC7qFjERUAPo9sU4g6UhDHb3mu",
+   "symbol": "KarenBench",
+   "usd_market_cap": null,
+   "ath_market_cap": null,
+   "complete": false,
+   "created_timestamp": 1795904370000,
+   "twitter": "https://x.com/demishassabis/status/2126802664591958209"
+  },
+  {
+   "mint": "5QdHiK3Dgu7cAVZF9sguTWSwBwh72YLAyWuPe3LHHyTi",
+   "symbol": "KarenBench",
+   "usd_market_cap": null,
+   "ath_market_cap": null,
+   "complete": false,
+   "created_timestamp": 1795904370000,
+   "twitter": "https://x.com/demishassabis/status/2126802664591958209"
+  },
+  {
+   "mint": "9KK8qM146T3H18PYk2bN9i6Pk9Gb4F9CYGp9hFLGpump",
+   "symbol": "LONGCAT",
+   "usd_market_cap": 1973.5386835514944,
+   "ath_market_cap": 1973.5386835514944,
+   "complete": false,
+   "created_timestamp": 1795904370000,
+   "twitter": null
+  },
+  {
+   "mint": "G1c334tSpEnKhYphCzYaSBgWHVQ95gsBxTghVqKuj7Hq",
+   "symbol": "KarenBench",
+   "usd_market_cap": null,
+   "ath_market_cap": null,
+   "complete": false,
+   "created_timestamp": 1795904369000,
+   "twitter": "https://x.com/demishassabis/status/2126802664591958209"
+  },
+  {
+   "mint": "7TmTD5AsoYqdXoqX28J3fNvLNDhSjZLMfbySHzK2aVYP",
+   "symbol": "KarenBench",
+   "usd_market_cap": null,
+   "ath_market_cap": null,
+   "complete": false,
+   "created_timestamp": 1795904369000,
+   "twitter": "https://x.com/demishassabis/status/2126802664591958209"
+  },
+  {
+   "mint": "4nxvAs5CUdowSdafRNs2EGxKRoVzvuxa2A6HMjNHpump",
+   "symbol": "\u9cb8\u9c7c\u5a18",
+   "usd_market_cap": 2181.729443466618,
+   "ath_market_cap": 2279.1031873785873,
+   "complete": false,
+   "created_timestamp": 1795904369000,
+   "twitter": null
+  },
+  {
+   "mint": "yvKd2Q4JFdkDQDG8YJCRRQQcMDSAM3krj7sp6JWpump",
+   "symbol": "ULTRA",
+   "usd_market_cap": 3254.215993288975,
+   "ath_market_cap": 3254.215993288975,
+   "complete": false,
+   "created_timestamp": 1795904369000,
+   "twitter": null
+  },
+  {
+   "mint": "Cnx7tfbRaPpNH4X1cHz32NzTwihijHipqyGh1x2vpump",
+   "symbol": "song",
+   "usd_market_cap": 3123.0388723146984,
+   "ath_market_cap": 3141.571674453057,
+   "complete": false,
+   "created_timestamp": 1795904368000,
+   "twitter": null
+  },
+  {
+   "mint": "AyH8Yvq5NMvTvi7gchCpiZN4UUq9ZEt7dJf5UhY9pump",
+   "symbol": "GAYCOIN",
+   "usd_market_cap": 1589.49454956805,
+   "ath_market_cap": 2872.3910700621977,
+   "complete": false,
+   "created_timestamp": 1795904368000,
+   "twitter": null
+  },
+  {
+   "mint": "7tBXemF1KKPARZgw1Y1tthb2azzq2nbo4w85UVoBpump",
+   "symbol": "ECIA",
+   "usd_market_cap": 3076.930525963855,
+   "ath_market_cap": 3076.930525963855,
+   "complete": false,
+   "created_timestamp": 1795904368000,
+   "twitter": "https://x.com/elonmusk/status/2125797463047258119?a=lQPS-AKYSOOJZqDT-e0&s=19"
+  },
+  {
+   "mint": "Ny1yNvCzAuNxY8sGZbQ1F44aK7Yo4PrT5KiP5FHpump",
+   "symbol": "PRPL",
+   "usd_market_cap": 1817.5823942762297,
+   "ath_market_cap": 2162.6910095865574,
+   "complete": false,
+   "created_timestamp": 1795904366000,
+   "twitter": null
+  },
+  {
+   "mint": "BTTDbwbv19MwEJK6DsyjWFy1r8GDi54Z9XwnzaSKpump",
+   "symbol": "WHITE",
+   "usd_market_cap": 2218.648320472491,
+   "ath_market_cap": 2541.1572907045584,
+   "complete": false,
+   "created_timestamp": 1795904365000,
+   "twitter": "https://x.com/elonmusk/status/2126802327478653010"
+  },
+  {
+   "mint": "D3dQAk996YWE9peQm5ivzwSxDPqpgRkubArnvDd3pump",
+   "symbol": "GrenCAT",
+   "usd_market_cap": 1405.2049473682298,
+   "ath_market_cap": 2144.334902165601,
+   "complete": false,
+   "created_timestamp": 1795904364000,
+   "twitter": null
+  },
+  {
+   "mint": "E6a5mx8S3ftiKWXaDS3zihTqmCeSC6eLBr3TqVyC2YRd",
+   "symbol": "KarenBench",
+   "usd_market_cap": null,
+   "ath_market_cap": null,
+   "complete": false,
+   "created_timestamp": 1795904363000,
+   "twitter": "https://x.com/BottomFloorChud/status/2126802960793608222"
+  },
+  {
+   "mint": "HBU1TFkZSsbR61hPA83XhzCcQ3LKYDBSXpQXM8ccqYCW",
+   "symbol": "KarenBench",
+   "usd_market_cap": null,
+   "ath_market_cap": null,
+   "complete": false,
+   "created_timestamp": 1795904363000,
+   "twitter": "https://x.com/BottomFloorChud/status/2126802960793608222"
+  },
+  {
+   "mint": "EQrvCosLV7JkHAJi2D2J6VrFYAWcPXQ2MiE3gMTom8EY",
+   "symbol": "KarenBench",
+   "usd_market_cap": 1966.965517306945,
+   "ath_market_cap": 1968.2503576115807,
+   "complete": false,
+   "created_timestamp": 1795904362000,
+   "twitter": "https://x.com/BottomFloorChud/status/2126802960793608222"
+  },
+  {
+   "mint": "79s5gY9qB65WJVLUgh8cKLsFfvAThgLZSEMXBxq5Asj2",
+   "symbol": "KarenBench",
+   "usd_market_cap": null,
+   "ath_market_cap": null,
+   "complete": false,
+   "created_timestamp": 1795904362000,
+   "twitter": "https://x.com/BottomFloorChud/status/2126802960793608222"
+  },
+  {
+   "mint": "HWYiogP4CNo5TjB9JUR67NsQGEixotx3KQm9Wn4apump",
+   "symbol": "WALLY",
+   "usd_market_cap": 2138.6551597284706,
+   "ath_market_cap": 3665.2697385768793,
+   "complete": false,
+   "created_timestamp": 1795904361000,
+   "twitter": "https://x.com/xcad3z/status/2126803154935091686"
+  },
+  {
+   "mint": "784ruvhofrNKZLyYS36G4rKSaW3eMcCduamMoHjSpump",
+   "symbol": "PANIC",
+   "usd_market_cap": 2361.0682809204823,
+   "ath_market_cap": 2361.0682809204823,
+   "complete": false,
+   "created_timestamp": 1795904360000,
+   "twitter": null
+  },
+  {
+   "mint": "5iRxn4JPiHdgnHPmzLFdZyCqJnYxf1ZeHDVV6Sitpump",
+   "symbol": "$Queen",
+   "usd_market_cap": 1999.4094632148735,
+   "ath_market_cap": 2018.540663295465,
+   "complete": false,
+   "created_timestamp": 1795904360000,
+   "twitter": null
+  },
+  {
+   "mint": "DhaXtRVTamf1WweSDzFuqts4jTyy4KZV6q12kY7Epump",
+   "symbol": "SATINU",
+   "usd_market_cap": 1973.5356500972196,
+   "ath_market_cap": 1993.3733768804555,
+   "complete": false,
+   "created_timestamp": 1795904357000,
+   "twitter": null
+  },
+  {
+   "mint": "EwHWWd8WMebtVfNckitZyUqk6T94GJwY6zBzxztpump",
+   "symbol": "wind",
+   "usd_market_cap": 2032.1393887388576,
+   "ath_market_cap": 2032.1393887388576,
+   "complete": false,
+   "created_timestamp": 1795904356000,
+   "twitter": null
+  },
+  {
+   "mint": "dNKbYicqoAoMUSXJX5y23ic4BNhHdhf6fnxG55Upump",
+   "symbol": "PS6",
+   "usd_market_cap": 1937.669512259217,
+   "ath_market_cap": 2790.3465270195743,
+   "complete": false,
+   "created_timestamp": 1795904350000,
+   "twitter": null
+  },
+  {
+   "mint": "3offKJqHanZMh6RWU1u54acyF8kmc1y27PxEitY7pump",
+   "symbol": "TEST COIN",
+   "usd_market_cap": 2652.480878260806,
+   "ath_market_cap": 2832.430343623856,
+   "complete": false,
+   "created_timestamp": 1795904350000,
+   "twitter": "https://x.com/Nikwalton_/status/2126802974639083660?a=pda2vamId9R04vh4y1g&s=20"
+  },
+  {
+   "mint": "WNbYCVbK36LYgGyio3gG7iJjwscT4tTKCyMqqvmpump",
+   "symbol": "LUV",
+   "usd_market_cap": 2960.383558602555,
+   "ath_market_cap": 2983.9065020974995,
+   "complete": false,
+   "created_timestamp": 1795904347000,
+   "twitter": null
+  },
+  {
+   "mint": "3nJ9VXGkRqrdD9X698rAEbF8ewG8j9CT1NbiYVPCpump",
+   "symbol": "GAME",
+   "usd_market_cap": 1966.9655180281657,
+   "ath_market_cap": 2949.624844602799,
+   "complete": false,
+   "created_timestamp": 1795904345000,
+   "twitter": "https://x.com/letsgamefun"
+  },
+  {
+   "mint": "5yfsG4vL5yhacBTNgv1VsJ6qX54fqGjxnFMKXMSZpump",
+   "symbol": "$MFRG",
+   "usd_market_cap": 173.82409860953848,
+   "ath_market_cap": 2368.2910260210756,
+   "complete": false,
+   "created_timestamp": 1795904338000,
+   "twitter": null
+  },
+  {
+   "mint": "DTppSaVh8FaFaha2N9g3GcAiAV8eG11WCpW5FbfCpump",
+   "symbol": "KarenBenchBN",
+   "usd_market_cap": 1966.9151911186857,
+   "ath_market_cap": 1980.0498136067079,
+   "complete": false,
+   "created_timestamp": 1795904337000,
+   "twitter": null
+  },
+  {
+   "mint": "2UzyYdrg9mgAaqJvKAAgXhqr6rifpoGhL5czm6LLpump",
+   "symbol": "ELON MUSK ",
+   "usd_market_cap": 6878.008204110839,
+   "ath_market_cap": 22257.6121535912,
+   "complete": false,
+   "created_timestamp": 1795904337000,
+   "twitter": "https://x.com/elonmusk"
+  },
+  {
+   "mint": "8wAjkFUySgfbqBK3ijCUn2shpFTtMhGqPsFhEWGQpump",
+   "symbol": "ubiase",
+   "usd_market_cap": 1967.7539621036533,
+   "ath_market_cap": 4425.098756184257,
+   "complete": false,
+   "created_timestamp": 1795904336000,
+   "twitter": "https://x.com/i/communities/2126114996818422609"
+  },
+  {
+   "mint": "5Rc3N1zPjCRk5eZmxCYHNJRuSsTuJXJZ7rVD8manpump",
+   "symbol": "fg",
+   "usd_market_cap": 90.34849975100032,
+   "ath_market_cap": 2525.485457026897,
+   "complete": false,
+   "created_timestamp": 1795904334000,
+   "twitter": null
+  },
+  {
+   "mint": "9x9eMQfrE5KZGMjY3H8Gvfo9pFdw4GqA6DSqES3rpump",
+   "symbol": "DOGE PAID",
+   "usd_market_cap": 3251.4684309604595,
+   "ath_market_cap": 3269.086521067346,
+   "complete": false,
+   "created_timestamp": 1795904332000,
+   "twitter": null
+  },
+  {
+   "mint": "8vNkMkV1CSDXN9AuZ5ZuGAiFw5DQEvpqqRbTkj4wpump",
+   "symbol": "KarenBenchBN",
+   "usd_market_cap": 1966.9151911186857,
+   "ath_market_cap": 1979.4868996582766,
+   "complete": false,
+   "created_timestamp": 1795904331000,
+   "twitter": "https://x.com/DanielCum77510/status/2126799948297515207"
+  },
+  {
+   "mint": "GDBBXkCAgUrMGAKfLpWYBwmGFcCh3tzoPvnkGNC7pump",
+   "symbol": "GNB",
+   "usd_market_cap": 1276.9613911547065,
+   "ath_market_cap": 2550.78153818761,
+   "complete": false,
+   "created_timestamp": 1795904331000,
+   "twitter": null
+  },
+  {
+   "mint": "HWEfJpuZ8HTUbV918d6q2iA3VtUvprq9dFq7M5jipump",
+   "symbol": "roarrr",
+   "usd_market_cap": 1990.6821541925308,
+   "ath_market_cap": 1990.6821541925308,
+   "complete": false,
+   "created_timestamp": 1795904329000,
+   "twitter": null
+  },
+  {
+   "mint": "Bvc6u3vVPTC6BiyMGpNAdGuBUVZ3GGt4XnnHczDupump",
+   "symbol": "song",
+   "usd_market_cap": 657.5708576090519,
+   "ath_market_cap": 2599.1892825339064,
+   "complete": false,
+   "created_timestamp": 1795904322000,
+   "twitter": null
+  },
+  {
+   "mint": "2MeTxKcAoXhL7RCQvoUQXs8AZpSMQRWPccWPCwYLQkQo",
+   "symbol": "KarenBench",
+   "usd_market_cap": 4118.935043089175,
+   "ath_market_cap": 6187.186957531688,
+   "complete": false,
+   "created_timestamp": 1795904319000,
+   "twitter": "https://x.com/BottomFloorChud/status/2126802960793608222"
+  },
+  {
+   "mint": "mmCaKdkEyiUopina5kbFkk9SkXrzXRpHaHHDnoRpump",
+   "symbol": "GASPURR",
+   "usd_market_cap": 982.0767729952049,
+   "ath_market_cap": 2244.2267378628558,
+   "complete": false,
+   "created_timestamp": 1795904318000,
+   "twitter": null
+  },
+  {
+   "mint": "9rwwbZhSR4agfUk593xrvfqQ1tzU6nuv5DdJDtK9pump",
+   "symbol": "KarenBenchBN",
+   "usd_market_cap": 2011.6516949241811,
+   "ath_market_cap": 2878.5420835539935,
+   "complete": false,
+   "created_timestamp": 1795904316000,
+   "twitter": "https://x.com/DanielCum77510/status/2126799948297515207"
+  },
+  {
+   "mint": "D5wzeEdHZ1iJzA8h5aszNHud9u6JevpmQkjAmsj8pump",
+   "symbol": "Madkat",
+   "usd_market_cap": 232.50603789376538,
+   "ath_market_cap": 2519.5002143021916,
+   "complete": false,
+   "created_timestamp": 1795904313000,
+   "twitter": null
+  },
+  {
+   "mint": "3Nmv4JQrEg7UCGwGfDKzzytkYo4F9oc5hnwPfMUhpump",
+   "symbol": "KarenBenchBN",
+   "usd_market_cap": 1967.2811354006542,
+   "ath_market_cap": 1980.4194297810234,
+   "complete": false,
+   "created_timestamp": 1795904312000,
+   "twitter": "https://x.com/DanielCum77510/status/2126799948297515207"
+  },
+  {
+   "mint": "7eb4BM7fLjVY1yMLmWwh92pDtNMWb1FhFYyBRjmFfFex",
+   "symbol": "KarenBench",
+   "usd_market_cap": 3076.8974544594275,
+   "ath_market_cap": 3576.200452835431,
+   "complete": false,
+   "created_timestamp": 1795904311000,
+   "twitter": null
+  },
+  {
+   "mint": "AsVnduw3ZkQ6QG1aNVCf7kYrM9ypSnyGp1MJbt5Qpump",
+   "symbol": "$JINKIES",
+   "usd_market_cap": 2146.2016757790543,
+   "ath_market_cap": 2777.5593864228476,
+   "complete": false,
+   "created_timestamp": 1795904310000,
+   "twitter": null
+  },
+  {
+   "mint": "E3zNiKVRtyZJb246eCr9EwtnaDKS1Fjhkgm3XpV3pump",
+   "symbol": "DOGE PAID",
+   "usd_market_cap": 3038.024871710715,
+   "ath_market_cap": 3049.4036947796776,
+   "complete": false,
+   "created_timestamp": 1795904305000,
+   "twitter": null
+  },
+  {
+   "mint": "GzQtA4fPEPW15UNBda91SNjwRicLen7yapAt35gWpump",
+   "symbol": "BPCATE",
+   "usd_market_cap": 1291.1192607465478,
+   "ath_market_cap": 3389.7182544588604,
+   "complete": false,
+   "created_timestamp": 1795904300000,
+   "twitter": null
+  },
+  {
+   "mint": "CbJzopEg7KDW1d68RwJfNoKjmcFWcmVo7VHCV5zRpump",
+   "symbol": "GAYCOIN",
+   "usd_market_cap": 1522.6101237616826,
+   "ath_market_cap": 2615.439407617464,
+   "complete": false,
+   "created_timestamp": 1795904299000,
+   "twitter": null
+  },
+  {
+   "mint": "7mp2FDtwqA9riCMkQrYRnrWKRog4e19EccackFszpump",
+   "symbol": "EGGH",
+   "usd_market_cap": 26.63260056703128,
+   "ath_market_cap": 3060.448337608471,
+   "complete": false,
+   "created_timestamp": 1795904297000,
+   "twitter": null
+  },
+  {
+   "mint": "ENNuuwMUFb3hweTRMzr7LX8bKDUhTJuofV4Nwfnypump",
+   "symbol": "GNB",
+   "usd_market_cap": 3136.984254921139,
+   "ath_market_cap": 5781.414292727828,
+   "complete": false,
+   "created_timestamp": 1795904296000,
+   "twitter": null
+  }
+ ],
+ "~10m old": [
+  {
+   "mint": "3eBWWqqoTVVCc4QAQmf5B1q9YExG3dDsHcMS4Xa3pump",
+   "symbol": "SPSC",
+   "usd_market_cap": 1964.1192919673813,
+   "ath_market_cap": 2343.4169138587513,
+   "complete": false,
+   "created_timestamp": 1795903913000,
+   "twitter": "https://x.com/HimothyyDeploys/status/2126538005888299516"
+  },
+  {
+   "mint": "68dkMXQhigAFD5RCJvCqDiLqwTaZn4mhSvFpUZr9pump",
+   "symbol": "wApe",
+   "usd_market_cap": 7.553840408221495,
+   "ath_market_cap": 2112.2564429342724,
+   "complete": false,
+   "created_timestamp": 1795903911000,
+   "twitter": null
+  },
+  {
+   "mint": "3BWJ8Y8o3qvKdqEV4HRP5uRYHMPF4SxZdVidVrbkpump",
+   "symbol": "GTA",
+   "usd_market_cap": 4303.024576486951,
+   "ath_market_cap": 4303.024576486951,
+   "complete": false,
+   "created_timestamp": 1795903906000,
+   "twitter": null
+  },
+  {
+   "mint": "B1xhXPQhafB2iH4MNZojUZwVX6EtacqFnFEFDAgkpump",
+   "symbol": "KB",
+   "usd_market_cap": 1964.9298034785536,
+   "ath_market_cap": 1964.9298034785536,
+   "complete": false,
+   "created_timestamp": 1795903905082,
+   "twitter": null
+  },
+  {
+   "mint": "5RBVyTGMMhsGWsBGARYZ1YE2FjK9yJjGYGnjXBoSpump",
+   "symbol": "WIF",
+   "usd_market_cap": 3063.4796504032047,
+   "ath_market_cap": 4111.920891467819,
+   "complete": false,
+   "created_timestamp": 1795903905000,
+   "twitter": "https://x.com/Complex/status/2126799636614504768"
+  },
+  {
+   "mint": "4vBfZFgK5Aexatw6MypZBqEtsJ3mXUWF681xLteCpump",
+   "symbol": "WOWS",
+   "usd_market_cap": 1975.730703781673,
+   "ath_market_cap": 1976.9164104557503,
+   "complete": false,
+   "created_timestamp": 1795903902000,
+   "twitter": null
+  },
+  {
+   "mint": "5gtohuSDXsp6MTgZ6hBm7mnP6udmDJdMtXG55uQxpump",
+   "symbol": "mmrich",
+   "usd_market_cap": 14.093355654292878,
+   "ath_market_cap": 2091.045438226134,
+   "complete": false,
+   "created_timestamp": 1795903901000,
+   "twitter": null
+  },
+  {
+   "mint": "7rsexNfMvZ6ZCdWMzbmBEiET42fyYEpPtVQQRK8Ypump",
+   "symbol": "DICE",
+   "usd_market_cap": 396.8419148989079,
+   "ath_market_cap": 2272.726524122706,
+   "complete": false,
+   "created_timestamp": 1795903901000,
+   "twitter": null
+  },
+  {
+   "mint": "8EWLxXZg6hhWt5zn98V2Uu1boNzSyREKZPq2Za5Fpump",
+   "symbol": "KAREN",
+   "usd_market_cap": 3077.4157856080287,
+   "ath_market_cap": 3840.2072054706878,
+   "complete": false,
+   "created_timestamp": 1795903901000,
+   "twitter": "https://twitter.com/jeffreyweichsel/status/2126801211781480542"
+  },
+  {
+   "mint": "EoJbQkWgdvRhsZi5nGRksowjvyVrKntB5Xk5hTkjtvQY",
+   "symbol": "KarenBench",
+   "usd_market_cap": 3079.9957780221703,
+   "ath_market_cap": 4123.981340093685,
+   "complete": false,
+   "created_timestamp": 1795903899000,
+   "twitter": "https://twitter.com/jeffreyweichsel/status/2126801211781480542"
+  },
+  {
+   "mint": "28JDeCeuwqDMQuWz5MhosWuqwK9fSakoBoMB4bbjpump",
+   "symbol": "CROCS",
+   "usd_market_cap": 349.10620776896815,
+   "ath_market_cap": 3809.6214930018587,
+   "complete": false,
+   "created_timestamp": 1795903895000,
+   "twitter": "https://x.com/uncquant/status/2126801037210313163"
+  },
+  {
+   "mint": "G7XuqnV41jEwD2iEfum8FnrEqX7pxmzZx917SJiCpump",
+   "symbol": "BURJ",
+   "usd_market_cap": 1962.7176322498594,
+   "ath_market_cap": 2161.5046760684536,
+   "complete": false,
+   "created_timestamp": 1795903895000,
+   "twitter": "https://x.com/p9Eagle/status/2126799921735225628"
+  },
+  {
+   "mint": "Bb62qpgBwVcbM1vYTst6k8aYYV4VKt17qo2vdTgrpump",
+   "symbol": "DOGE PAID",
+   "usd_market_cap": 1293.3232475116092,
+   "ath_market_cap": 1995.5699109628308,
+   "complete": false,
+   "created_timestamp": 1795903893000,
+   "twitter": null
+  },
+  {
+   "mint": "HqahD8bZbq1xbFHstVw3eGPP7fApT39nKBbK2NYSpump",
+   "symbol": "Optimus",
+   "usd_market_cap": 1965.2881967918013,
+   "ath_market_cap": 4797.528081327731,
+   "complete": false,
+   "created_timestamp": 1795903892000,
+   "twitter": "https://x.com/pikalosi/status/2126801155552325680?a=v0T1fraO9Lpz4i8YfE0&s=20"
+  },
+  {
+   "mint": "28JDX5LYaYYKoyjcQ836aYcEXL3dkrXyKCU9ut3ypump",
+   "symbol": "Moon",
+   "usd_market_cap": 2.291222191792706,
+   "ath_market_cap": 3508.279000653997,
+   "complete": false,
+   "created_timestamp": 1795903890000,
+   "twitter": null
+  },
+  {
+   "mint": "8fB2SRV2vK6cyKwG4LmKrM86YL59WwQQEJGLi48Upump",
+   "symbol": "CHANCE",
+   "usd_market_cap": 1966.96551737251,
+   "ath_market_cap": 2300.109310730926,
+   "complete": false,
+   "created_timestamp": 1795903889000,
+   "twitter": "https://x.com/barnsrebirth0/status/2126801156106023330"
+  },
+  {
+   "mint": "B8U4fjTxp4eeBVPCfgaYBDAxCxHPpvG8etS98tZgpump",
+   "symbol": "CROCKS",
+   "usd_market_cap": 3055.395140824231,
+   "ath_market_cap": 3157.2729017792685,
+   "complete": false,
+   "created_timestamp": 1795903889000,
+   "twitter": "https://x.com/uncquant/status/2126801037210313163"
+  },
+  {
+   "mint": "A7bTvUhgdRfe4WFPFTG7Ph3J7AMSW9vYWxcsEwYJpump",
+   "symbol": "RICK",
+   "usd_market_cap": 3131.0782002308824,
+   "ath_market_cap": 3217.6688775842335,
+   "complete": false,
+   "created_timestamp": 1795903885000,
+   "twitter": null
+  },
+  {
+   "mint": "9WgEymCwzD5nrtNRFzAHeJb9LQJXn9BrfCfgMtCUpump",
+   "symbol": "DICE",
+   "usd_market_cap": 2368.9444490009073,
+   "ath_market_cap": 2446.670222475364,
+   "complete": false,
+   "created_timestamp": 1795903885000,
+   "twitter": null
+  },
+  {
+   "mint": "J7pTByY7GXnYzz7UXsiMqWXdYJ2ufhapcpzV1QRQpump",
+   "symbol": "USMS",
+   "usd_market_cap": 1.4992984157015836,
+   "ath_market_cap": 3123.779745043839,
+   "complete": false,
+   "created_timestamp": 1795903884000,
+   "twitter": null
+  },
+  {
+   "mint": "HNQ4CZGn6U4byejmVE6Ep3XK4GD5UogMTZQ1T2pbpump",
+   "symbol": "OCB",
+   "usd_market_cap": 1947.2155942044965,
+   "ath_market_cap": 2480.106398279204,
+   "complete": false,
+   "created_timestamp": 1795903882000,
+   "twitter": "https://x.com/chain_broker/status/2023427150767137000?a=i0hmyusic2BmTKvawd4&s=20"
+  },
+  {
+   "mint": "7vnmSZFEAfLGaf5WJNpDp3K9R2MCkJusSPAya4p8pump",
+   "symbol": "$CCOW",
+   "usd_market_cap": 179.93671884268676,
+   "ath_market_cap": 1973.0200020968323,
+   "complete": false,
+   "created_timestamp": 1795903882000,
+   "twitter": null
+  },
+  {
+   "mint": "5T7hz658piioUpkZAjgAiFH1cEWTRdxaAiVvsbazpump",
+   "symbol": "PS5",
+   "usd_market_cap": 95.47801500042625,
+   "ath_market_cap": 2684.7073716300856,
+   "complete": false,
+   "created_timestamp": 1795903879000,
+   "twitter": null
+  },
+  {
+   "mint": "EJFPx7YwbRjZgZBQKnEhv8auJPmZQMSMD4JGeXRnpump",
+   "symbol": "EGGH",
+   "usd_market_cap": 3153.244854828427,
+   "ath_market_cap": 3166.1946128293935,
+   "complete": false,
+   "created_timestamp": 1795903879000,
+   "twitter": null
+  },
+  {
+   "mint": "EJHa5L5vBe55fYKMgqGQaBxLnCH4kjxBVaBFssmqpump",
+   "symbol": "ELIZABETH",
+   "usd_market_cap": 1800.0419006234927,
+   "ath_market_cap": 2259.723746447265,
+   "complete": false,
+   "created_timestamp": 1795903874000,
+   "twitter": null
+  },
+  {
+   "mint": "jmysqJ9vCwqiYN5mPXVT8479FxJBJYwkwSEufUhpump",
+   "symbol": "BTC",
+   "usd_market_cap": 2414.387356814503,
+   "ath_market_cap": 3147.0552461401808,
+   "complete": false,
+   "created_timestamp": 1795903869000,
+   "twitter": null
+  },
+  {
+   "mint": "2XCNYuzg5cc8TzG3a1GnoPurq6Svcr1mH9kT6WCuLD54",
+   "symbol": "CROCS",
+   "usd_market_cap": null,
+   "ath_market_cap": null,
+   "complete": false,
+   "created_timestamp": 1795903868000,
+   "twitter": "https://x.com/uncquant/status/2126801037210313163"
+  },
+  {
+   "mint": "BvS19ySyE8DbuLHxPy47AEasmRAgvLWckeT7sLTLpump",
+   "symbol": "CROCS",
+   "usd_market_cap": 3053.7674909775915,
+   "ath_market_cap": 8904.565692370506,
+   "complete": false,
+   "created_timestamp": 1795903866000,
+   "twitter": "https://x.com/uncquant/status/2126801037210313163"
+  },
+  {
+   "mint": "4KyzZVbRHLT6C3YKwE9RwLbVwdpxWd7f9FkyL97Spump",
+   "symbol": "dogbaton",
+   "usd_market_cap": 2.8035022474482734,
+   "ath_market_cap": 5295.763805957114,
+   "complete": false,
+   "created_timestamp": 1795903865000,
+   "twitter": null
+  },
+  {
+   "mint": "ACdw6eRr9Gf1Se7BnrmpqYWLiLrugeuSaf2kaKU8cKJv",
+   "symbol": "OHA",
+   "usd_market_cap": 1963.5779192368984,
+   "ath_market_cap": 2002.416067781958,
+   "complete": false,
+   "created_timestamp": 1795903865000,
+   "twitter": "https://x.com/AviSchiffmann/status/2126800263294140596"
+  },
+  {
+   "mint": "8o4WzMGuhMSw46uZyyQCTNWEzXv4bwfUq1g3dNnkpump",
+   "symbol": "OOG",
+   "usd_market_cap": 3077.4156624955153,
+   "ath_market_cap": 3077.8315044321157,
+   "complete": false,
+   "created_timestamp": 1795903864000,
+   "twitter": "https://www.reddit.com/r/FuckYouKaren/s/jfXhAHrdNJ"
+  },
+  {
+   "mint": "6f1j7DNiXdhy6C4k7BAkVJB4U6YQM9tkfxJ1i3UQpump",
+   "symbol": "Dog Think",
+   "usd_market_cap": 24.832474198363414,
+   "ath_market_cap": 2403.9331301247753,
+   "complete": false,
+   "created_timestamp": 1795903862000,
+   "twitter": null
+  },
+  {
+   "mint": "8iDq3oUq7gPyzxh8wJdDz5PHbYNMNreEKVRgTiuwpump",
+   "symbol": "GREMLIN",
+   "usd_market_cap": 1963.2805223593102,
+   "ath_market_cap": 3133.6216674328593,
+   "complete": false,
+   "created_timestamp": 1795903861000,
+   "twitter": "https://x.com/i/communities/2126484251721686607"
+  },
+  {
+   "mint": "DFpdLUhAmYmrLTk8BSizmgggLUhA6GPmc1DxrFNDpump",
+   "symbol": "SOOTS",
+   "usd_market_cap": 95.16963634573665,
+   "ath_market_cap": 1995.2734188297404,
+   "complete": false,
+   "created_timestamp": 1795903860000,
+   "twitter": null
+  },
+  {
+   "mint": "5NdnQKUTF9LTEPE47RopvyqRiwzSg2uuX9ig4WcDpump",
+   "symbol": "BRAINROT",
+   "usd_market_cap": 16.527519454014413,
+   "ath_market_cap": 2223.420189806299,
+   "complete": false,
+   "created_timestamp": 1795903860000,
+   "twitter": null
+  },
+  {
+   "mint": "9vi4DYLoVqh7fhnsGXCEZjZ1M8jiDp5ZkqC5N36opump",
+   "symbol": "WIF",
+   "usd_market_cap": 3063.3185379786364,
+   "ath_market_cap": 3889.1950623426037,
+   "complete": false,
+   "created_timestamp": 1795903860000,
+   "twitter": "https://x.com/Complex/status/2126799636614504768"
+  },
+  {
+   "mint": "DpHngkrQfAFNUhEZW812aqj8vpU8ydAmS4XwzeCVpump",
+   "symbol": "OCB",
+   "usd_market_cap": 2608.156375524739,
+   "ath_market_cap": 2991.906719269401,
+   "complete": false,
+   "created_timestamp": 1795903859000,
+   "twitter": "https://x.com/chain_broker/status/2023427150767137000?a=i0hmyusic2BmTKvawd4&s=20"
+  },
+  {
+   "mint": "9tw1v5g1gFWM9mhz9pMsUkXeWLRX6XFjFPrtLdA5pump",
+   "symbol": "PS5",
+   "usd_market_cap": 153.29619829360746,
+   "ath_market_cap": 2387.0856106084943,
+   "complete": false,
+   "created_timestamp": 1795903856000,
+   "twitter": null
+  },
+  {
+   "mint": "BuEXVPpfiLP8rtSwQyB4uNjb4ShqSNZ7qGioDU49pump",
+   "symbol": "sol",
+   "usd_market_cap": 2187.052221758717,
+   "ath_market_cap": 3029.634393401437,
+   "complete": false,
+   "created_timestamp": 1795903855000,
+   "twitter": null
+  },
+  {
+   "mint": "MyAnTuXmjedHjwPuQvBTGY6Xah7wkKhHia66M32pump",
+   "symbol": "Joe",
+   "usd_market_cap": 1963.3748828367693,
+   "ath_market_cap": 3999.667136589242,
+   "complete": false,
+   "created_timestamp": 1795903853000,
+   "twitter": "https://x.com/ZzzzzSol/status/2126801023545004268"
+  },
+  {
+   "mint": "E4TTG2K5QPdHgtwk3VLVEv5nEJKosTeQbFNtYFSepump",
+   "symbol": "DSTV",
+   "usd_market_cap": 54.290231523204874,
+   "ath_market_cap": 1971.7305455292903,
+   "complete": false,
+   "created_timestamp": 1795903851000,
+   "twitter": null
+  },
+  {
+   "mint": "9qy6tnNqV6hUqLSbS3QmkqAjLN1VAeXZZomRg8HApump",
+   "symbol": "ULTRA",
+   "usd_market_cap": 787.4905369582821,
+   "ath_market_cap": 4492.807067976279,
+   "complete": false,
+   "created_timestamp": 1795903851000,
+   "twitter": null
+  },
+  {
+   "mint": "AVGYUG8HsXKXW3cvMkTFBScvsJGVGxvfKh4aXHcCpump",
+   "symbol": "WEIRDCAT",
+   "usd_market_cap": 2438.120220334082,
+   "ath_market_cap": 2479.669705268566,
+   "complete": false,
+   "created_timestamp": 1795903850000,
+   "twitter": null
+  },
+  {
+   "mint": "g1GnPCAVYVpSyGZrTkJD7ymVbvaBtuqEbahRbMmpump",
+   "symbol": "sol",
+   "usd_market_cap": 1354.7555544020092,
+   "ath_market_cap": 2136.2969169878766,
+   "complete": false,
+   "created_timestamp": 1795903845000,
+   "twitter": null
+  },
+  {
+   "mint": "DhesYdVSPtLX3qU9uyYgcPm5RsGLA82PsaaujxHZpump",
+   "symbol": "kittylick",
+   "usd_market_cap": 737.954196923092,
+   "ath_market_cap": 2028.2414231594353,
+   "complete": false,
+   "created_timestamp": 1795903840000,
+   "twitter": null
+  },
+  {
+   "mint": "39USsoRCEB7Bjd1EGERwTHB8on18LtNG3itB1aaUpump",
+   "symbol": "Fox",
+   "usd_market_cap": 6486.466859472213,
+   "ath_market_cap": 6535.148577852935,
+   "complete": false,
+   "created_timestamp": 1795903840000,
+   "twitter": null
+  },
+  {
+   "mint": "FDBFLmxAtzrianMDJBaFR4Y64qFbEuTgo5Jj8enBpump",
+   "symbol": "CHAROC",
+   "usd_market_cap": 2708.208650460012,
+   "ath_market_cap": 7208.335315119499,
+   "complete": false,
+   "created_timestamp": 1795903839000,
+   "twitter": null
+  },
+  {
+   "mint": "GouQ3mPJcPLsUj7gfh8VQ7SMcFbUf1pdigA1dRX6pump",
+   "symbol": "OTTER",
+   "usd_market_cap": 2338.4155253500385,
+   "ath_market_cap": 2518.247122392045,
+   "complete": false,
+   "created_timestamp": 1795903833000,
+   "twitter": null
+  },
+  {
+   "mint": "6aGihEB4zLTZeyAWaY2yRDPfDLNMKVq8r2rQDvuFgLtt",
+   "symbol": "Moffy",
+   "usd_market_cap": 3063.7299045607815,
+   "ath_market_cap": 3075.734382494088,
+   "complete": false,
+   "created_timestamp": 1795903832000,
+   "twitter": "https://x.com/Brekfres/status/2126800839402729953"
+  },
+  {
+   "mint": "9VDhDKozz5Haj1LZ7F1XPvAEXQAPCt8GU3Cpgv8Mpump",
+   "symbol": "OCB",
+   "usd_market_cap": 774.4984282083685,
+   "ath_market_cap": 3274.4235922829444,
+   "complete": false,
+   "created_timestamp": 1795903830000,
+   "twitter": "https://x.com/chain_broker/status/2023427150767137000?a=i0hmyusic2BmTKvawd4&s=20"
+  }
+ ],
+ "~20m old": [
+  {
+   "mint": "J6Jei8yiPkzFxr8xYmQmjLHayiMD9Wm13QZQy5c2pump",
+   "symbol": "BENCHED",
+   "usd_market_cap": 2141.6612053001386,
+   "ath_market_cap": 6116.63618105829,
+   "complete": false,
+   "created_timestamp": 1795903346000,
+   "twitter": "https://x.com/benchedkaren/status/2126798832151494692"
+  },
+  {
+   "mint": "Ehb63H2Rtm4FJnVa2SJSwudrGCALb6TYUDHwVcbDpump",
+   "symbol": "$KAREN",
+   "usd_market_cap": 1964.6717803000997,
+   "ath_market_cap": 2003.4557336728426,
+   "complete": false,
+   "created_timestamp": 1795903345000,
+   "twitter": "https://x.com/elonmusk/status/2126787897961648383?a=lVNWLopi5m0eST7kMOA&s=46"
+  },
+  {
+   "mint": "Asj4f1SSmQnH6Vau7Lqsx5DprCQYmGiBMe34jakpump",
+   "symbol": "KarenBench",
+   "usd_market_cap": 1966.5997884812105,
+   "ath_market_cap": 1969.2262617428505,
+   "complete": false,
+   "created_timestamp": 1795903344000,
+   "twitter": "https://x.com/elonmusk/status/2126787897961648383"
+  },
+  {
+   "mint": "HLQAr8DVNfAkXytd2UM28BqWwm6k3vpqZVLYr4NPpump",
+   "symbol": "KarenBench",
+   "usd_market_cap": 1966.9471967380862,
+   "ath_market_cap": 6331.2039759739555,
+   "complete": false,
+   "created_timestamp": 1795903339000,
+   "twitter": "https://x.com/i/status/2126798808193630281"
+  },
+  {
+   "mint": "5iEnhfzoDk7L9jPhXguw8249kWVhfepwPDuMH4oBpump",
+   "symbol": "Lone",
+   "usd_market_cap": 2942.175947223869,
+   "ath_market_cap": 3146.891812840907,
+   "complete": false,
+   "created_timestamp": 1795903336000,
+   "twitter": null
+  },
+  {
+   "mint": "GKatD9FTLmWBVrooBd9cdVD7XNYX8VvhhtkDVUwKpump",
+   "symbol": "$GOAT",
+   "usd_market_cap": 2283.485882916939,
+   "ath_market_cap": 3000.2415718280504,
+   "complete": false,
+   "created_timestamp": 1795903333000,
+   "twitter": null
+  },
+  {
+   "mint": "4kqLk1DLxgmJEwCKuUqXXgxXv7qfvoXmjpeRCGSDpump",
+   "symbol": "SOOTS",
+   "usd_market_cap": 2440.5897734472255,
+   "ath_market_cap": 2490.77373479387,
+   "complete": false,
+   "created_timestamp": 1795903333000,
+   "twitter": null
+  },
+  {
+   "mint": "7vduScN5SsdbQm2ENymppDfgdkF23CjvWaxXFyxupump",
+   "symbol": "KarenBen",
+   "usd_market_cap": 1963.598683832484,
+   "ath_market_cap": 3609.446888012514,
+   "complete": false,
+   "created_timestamp": 1795903330000,
+   "twitter": "https://x.com/elonmusk/status/2126787897961648383?a=BflGTB58oss0C7bX5sw&s=46"
+  },
+  {
+   "mint": "ED8qJcgRpqjwDD58Pnwed3VKeTGvV9eQsA9tBEwdpump",
+   "symbol": "GTA",
+   "usd_market_cap": 9.879180414808628,
+   "ath_market_cap": 1975.2823993621068,
+   "complete": false,
+   "created_timestamp": 1795903329000,
+   "twitter": null
+  },
+  {
+   "mint": "HtMi97H6rnRwK5QUku8UzQ1VTL6kJ112jJsdAeBApump",
+   "symbol": "KARENBENC",
+   "usd_market_cap": 1966.1115279085006,
+   "ath_market_cap": 1969.0556539202157,
+   "complete": false,
+   "created_timestamp": 1795903327520,
+   "twitter": null
+  },
+  {
+   "mint": "8cUqpMJ4omHbNwQScAcm3MBYa6oniNLEaTLeE3gepump",
+   "symbol": "CROCS",
+   "usd_market_cap": 1965.8353731079321,
+   "ath_market_cap": 2280.8802034793393,
+   "complete": false,
+   "created_timestamp": 1795903327000,
+   "twitter": "https://x.com/Noorii__5/status/2126796125977858316"
+  },
+  {
+   "mint": "2CZYwApGg4QVwp1sYsYf5Q2iPK4okNrP1mHb4dUNCXro",
+   "symbol": "KarenBench",
+   "usd_market_cap": 1966.2292255705656,
+   "ath_market_cap": 2964.6652442044615,
+   "complete": false,
+   "created_timestamp": 1795903325000,
+   "twitter": "https://x.com/i/status/2126798808193630281"
+  },
+  {
+   "mint": "DKWo1PRyTviiCXhw67SFTyQrbu1VxhSX13793JLjnpvp",
+   "symbol": "CAPEQ",
+   "usd_market_cap": 2178.179823177562,
+   "ath_market_cap": 2178.179823177562,
+   "complete": false,
+   "created_timestamp": 1795903319000,
+   "twitter": "https://x.com/NoPvPfun"
+  },
+  {
+   "mint": "EZr2Ru5RdbTmiPZgWfmMJ2m6kFMbcb2hCNBiEAQvpump",
+   "symbol": "GTA",
+   "usd_market_cap": 20.90278395606948,
+   "ath_market_cap": 2514.5559526556294,
+   "complete": false,
+   "created_timestamp": 1795903316000,
+   "twitter": null
+  },
+  {
+   "mint": "Ekfzw4Hu4PNMqPMRkYtPSJgr4ajgRyiZJapE1qxPguv1",
+   "symbol": "BARON",
+   "usd_market_cap": 3061.74115614258,
+   "ath_market_cap": 3063.0110438578918,
+   "complete": false,
+   "created_timestamp": 1795903314000,
+   "twitter": null
+  },
+  {
+   "mint": "CWbybszXwUWvkYMqDWUroctz3a6CQaz1nPEaazH2pump",
+   "symbol": "ELIZABETH",
+   "usd_market_cap": 488.78782566695594,
+   "ath_market_cap": 2523.266035748103,
+   "complete": false,
+   "created_timestamp": 1795903313000,
+   "twitter": null
+  },
+  {
+   "mint": "CPhFwbjkf5yQRkJYd9iGvB324unQhmSccqEZdVdHpump",
+   "symbol": "Fox",
+   "usd_market_cap": 2706.315035904172,
+   "ath_market_cap": 2792.903416986126,
+   "complete": false,
+   "created_timestamp": 1795903312000,
+   "twitter": null
+  },
+  {
+   "mint": "47PbC7c6UYzmbiLendM8mJ7VrAbv8pmXoP3nu3VCpump",
+   "symbol": "SAVPIR",
+   "usd_market_cap": 77.71701807538635,
+   "ath_market_cap": 2101.4381842977186,
+   "complete": false,
+   "created_timestamp": 1795903312000,
+   "twitter": null
+  },
+  {
+   "mint": "GheksUGjfPTcLaA7PW1JAn2dpnUXPfUvEf7rfNKwpump",
+   "symbol": "PANIC",
+   "usd_market_cap": 2853.600724406743,
+   "ath_market_cap": 2864.872215598538,
+   "complete": false,
+   "created_timestamp": 1795903312000,
+   "twitter": null
+  },
+  {
+   "mint": "7E8pTkfKiJAMhnk19CMqHeKhvEf5QgvKGTasx4J9pump",
+   "symbol": "$ROYAL",
+   "usd_market_cap": 1943.4536071785935,
+   "ath_market_cap": 6896.0470597070225,
+   "complete": false,
+   "created_timestamp": 1795903311000,
+   "twitter": null
+  },
+  {
+   "mint": "7FfN9FFjUSEiwx6W1xVLEs5QtqBzha7ryo9uFfGFpump",
+   "symbol": "KarenBench",
+   "usd_market_cap": 3019.921420069982,
+   "ath_market_cap": 11241.501671197078,
+   "complete": false,
+   "created_timestamp": 1795903309000,
+   "twitter": "https://x.com/xcad3z/status/2126798744309936434"
+  },
+  {
+   "mint": "94d5bYcGBzuJG2rVajWKQiSNH4QofQ47pJH3nKAMpump",
+   "symbol": "PROPRTY",
+   "usd_market_cap": 1964.517415763357,
+   "ath_market_cap": 2429.901443604937,
+   "complete": false,
+   "created_timestamp": 1795903308000,
+   "twitter": null
+  },
+  {
+   "mint": "EwHFbWymefHif9daNqi6SNZueg9ZMqo3npPePn2Kpump",
+   "symbol": "DICE",
+   "usd_market_cap": 4.575134289348454,
+   "ath_market_cap": 5009.224750263365,
+   "complete": true,
+   "created_timestamp": 1795903307000,
+   "twitter": null
+  },
+  {
+   "mint": "Z5eqjJZREBNgbWDUttRde6Ciw9eh3gAcLAoj2BUpump",
+   "symbol": "RICK",
+   "usd_market_cap": 667.8539709415637,
+   "ath_market_cap": 2353.513145307065,
+   "complete": false,
+   "created_timestamp": 1795903306000,
+   "twitter": null
+  },
+  {
+   "mint": "FjGX9XAWt1cQriy77NvT4FhwJ1HKv7sF1cGxWWvMpump",
+   "symbol": "$LOLABUN",
+   "usd_market_cap": 2899.314023264664,
+   "ath_market_cap": 3001.2377027315033,
+   "complete": false,
+   "created_timestamp": 1795903305000,
+   "twitter": null
+  },
+  {
+   "mint": "6NNcVDifzbddhzpWh11RWbhYLmvXzmiKN5v3wuaypump",
+   "symbol": "dogbaton",
+   "usd_market_cap": 12.725031192615091,
+   "ath_market_cap": 3833.5904439751885,
+   "complete": false,
+   "created_timestamp": 1795903305000,
+   "twitter": null
+  },
+  {
+   "mint": "HNyoSGftmyQzjekQChiw9pcwysc2spiroZyHiy8ppump",
+   "symbol": "SOOTS",
+   "usd_market_cap": 836.1751377611048,
+   "ath_market_cap": 4011.55263329537,
+   "complete": false,
+   "created_timestamp": 1795903304000,
+   "twitter": null
+  },
+  {
+   "mint": "42j3pt6m2tcHgqJx4u5owu4YTz7MmfmD3mo1kYX3pump",
+   "symbol": "GTA",
+   "usd_market_cap": 141.52768027935727,
+   "ath_market_cap": 5962.2820979526205,
+   "complete": false,
+   "created_timestamp": 1795903302000,
+   "twitter": null
+  },
+  {
+   "mint": "Aaggr8oYpUZ4QpZrybLMjvwgo9HapremR1rWhfKqvyZP",
+   "symbol": "FENRIRCOIN",
+   "usd_market_cap": null,
+   "ath_market_cap": null,
+   "complete": false,
+   "created_timestamp": 1795903299000,
+   "twitter": "https://x.com/DrPlaceboSOL"
+  },
+  {
+   "mint": "4KmeGKQDWPS3r5w5k47zA4GjwLQSj3MQPavRdD3dpump",
+   "symbol": "X",
+   "usd_market_cap": 2407.705605636288,
+   "ath_market_cap": 2474.543583394952,
+   "complete": false,
+   "created_timestamp": 1795903293000,
+   "twitter": "https://x.com/elonmusk/status/2126789613788316014?a=mk7a9QW0JXXr6I-IR5o&s=46"
+  },
+  {
+   "mint": "G6igPeXjTwqr9qsp6QyGhew4amNwi7fAfHdJ3csGpump",
+   "symbol": "AKOB",
+   "usd_market_cap": 1963.523543069991,
+   "ath_market_cap": 1995.2886413991012,
+   "complete": false,
+   "created_timestamp": 1795903292663,
+   "twitter": null
+  },
+  {
+   "mint": "GMiven59ZedWy53R6ZyCYVBqe32oUSyQcr46idxCpump",
+   "symbol": "KarenBench",
+   "usd_market_cap": 1966.599788612317,
+   "ath_market_cap": 2522.5459073080515,
+   "complete": false,
+   "created_timestamp": 1795903292000,
+   "twitter": "https://x.com/micjm/status/2126798000219460029"
+  },
+  {
+   "mint": "3hFLDgTPhCH11dDVo6npYEWAYptoE3DXDG9dgEyKpump",
+   "symbol": "$SLEEPY",
+   "usd_market_cap": 1978.4817848833513,
+   "ath_market_cap": 1990.253365411146,
+   "complete": false,
+   "created_timestamp": 1795903292000,
+   "twitter": null
+  },
+  {
+   "mint": "75nSc2YZQSeW1QvNEuAwpdubkWyeCVaarJdmF3DVpump",
+   "symbol": "GAYCOIN",
+   "usd_market_cap": 3534.7896051284065,
+   "ath_market_cap": 3605.356530987095,
+   "complete": false,
+   "created_timestamp": 1795903290000,
+   "twitter": null
+  },
+  {
+   "mint": "FrrC99ZoAbcLGtJmGyTLW5JswH63z7N3ivuKMhYrFMfZ",
+   "symbol": "KarenBench",
+   "usd_market_cap": 1965.9292825344996,
+   "ath_market_cap": 3114.706874948462,
+   "complete": false,
+   "created_timestamp": 1795903288000,
+   "twitter": "https://x.com/mfSoared/status/2126788667733840120"
+  },
+  {
+   "mint": "2B4GR5NBdZjTLS6eGZHLedUPcxFtj4BCZgMXeM9Fpump",
+   "symbol": "Hedwig",
+   "usd_market_cap": 3355.6108261088666,
+   "ath_market_cap": 5450.748194282042,
+   "complete": false,
+   "created_timestamp": 1795903288000,
+   "twitter": "https://x.com/HedwigSolana"
+  },
+  {
+   "mint": "7ecwAimAWXjz3BkC6XkawWRf9PLgrUVtPRV93tpgpump",
+   "symbol": "GTA",
+   "usd_market_cap": 6.3099138806201625,
+   "ath_market_cap": 2740.6070380765127,
+   "complete": false,
+   "created_timestamp": 1795903286000,
+   "twitter": null
+  },
+  {
+   "mint": "9SsjGXjw7QHxqpSb2DbV57xacWZZR97Lb13n1N7GWki8",
+   "symbol": "KarenBench",
+   "usd_market_cap": 3077.354215582455,
+   "ath_market_cap": 3365.790501604463,
+   "complete": false,
+   "created_timestamp": 1795903283000,
+   "twitter": "https://x.com/mfSoared/status/2126788667733840120"
+  },
+  {
+   "mint": "58K3BY2L2fn9W8RGWN8xVb97sAkegxKYzw2EpnTopump",
+   "symbol": "SOOTS",
+   "usd_market_cap": 88.71514254120157,
+   "ath_market_cap": 2436.6328472015934,
+   "complete": false,
+   "created_timestamp": 1795903282000,
+   "twitter": null
+  },
+  {
+   "mint": "5uSaxtZUCNu6zjxCABsSMjon33m4ziDMPFFakj8Zpump",
+   "symbol": "mmrich",
+   "usd_market_cap": 331.80044186615095,
+   "ath_market_cap": 3931.3760168124168,
+   "complete": false,
+   "created_timestamp": 1795903278000,
+   "twitter": null
+  },
+  {
+   "mint": "STUfwPaW8YHEp4CcpbYjQPc7jjXNaA9vYdY6bLGqKQh",
+   "symbol": "STU",
+   "usd_market_cap": 1967.9273076009258,
+   "ath_market_cap": 4517.829603145377,
+   "complete": false,
+   "created_timestamp": 1795903277000,
+   "twitter": "https://x.com/i/communities/2126122617458413960"
+  },
+  {
+   "mint": "DbWHa5qb7pbgAe2a7kCtszyo8xicedtxPiDjJ1hFnGpW",
+   "symbol": "DCAT",
+   "usd_market_cap": 1964.958062950755,
+   "ath_market_cap": 2621.273013000685,
+   "complete": false,
+   "created_timestamp": 1795903277000,
+   "twitter": null
+  },
+  {
+   "mint": "DjEfRdsuWkC18vKXk7S2nQk9UVm7ZqSa4bWJxKpcpump",
+   "symbol": "KarenBench",
+   "usd_market_cap": 2096.310385637154,
+   "ath_market_cap": 4405.728857637478,
+   "complete": false,
+   "created_timestamp": 1795903274000,
+   "twitter": "https://x.com/micjm/status/2126798000219460029"
+  },
+  {
+   "mint": "BSZb1aPxkqJsQfCYwE1Wp9ep8rfxWG3Pwda5tfDYpump",
+   "symbol": "$ROYAL",
+   "usd_market_cap": 2240.909044304002,
+   "ath_market_cap": 2316.138183446804,
+   "complete": false,
+   "created_timestamp": 1795903271000,
+   "twitter": null
+  },
+  {
+   "mint": "FtMruoL7wCLcoESpZDUDSAMcFE4wfoMSSMs1V4yWpump",
+   "symbol": "KAREN",
+   "usd_market_cap": 1998.9782837873001,
+   "ath_market_cap": 4062.625660953483,
+   "complete": false,
+   "created_timestamp": 1795903270565,
+   "twitter": null
+  },
+  {
+   "mint": "4gQWgfFLpHRcstF1ndcvee4EyPUhPwU5GWc4k8ABpump",
+   "symbol": "trench",
+   "usd_market_cap": 2120.6582996949546,
+   "ath_market_cap": 2134.4450166660235,
+   "complete": false,
+   "created_timestamp": 1795903270000,
+   "twitter": null
+  },
+  {
+   "mint": "Ha7pSfWemgZTn25HjsqrW8JKopkDHq1952jk1PP9pump",
+   "symbol": "TMFB",
+   "usd_market_cap": 1530.8142327146156,
+   "ath_market_cap": 1621.0241136656998,
+   "complete": false,
+   "created_timestamp": 1795903269000,
+   "twitter": "https://x.com/holdersnowball/status/2126786456765059295?a=3YL-6dwP1JRNVrfrPpo&s=20"
+  },
+  {
+   "mint": "HSPg7t8tn3NuFuHcWYM7VoqyBSLP7yvWLyJPfBQQpump",
+   "symbol": "Benchcoin",
+   "usd_market_cap": 3400.329473412263,
+   "ath_market_cap": 3400.329473412263,
+   "complete": false,
+   "created_timestamp": 1795903268000,
+   "twitter": null
+  },
+  {
+   "mint": "oMc59LsHdnHmRnfxg6zF5uT4kescEGnUjnFTXLSpump",
+   "symbol": "HNSZMMR",
+   "usd_market_cap": 15790.913170624053,
+   "ath_market_cap": 15928.670590149975,
+   "complete": false,
+   "created_timestamp": 1795903267000,
+   "twitter": null
+  },
+  {
+   "mint": "HJFwLVSUaiZS75AZacebNQct7pz4g5XjgYpFcM9Tpump",
+   "symbol": "TRACE",
+   "usd_market_cap": 1966.4232059843803,
+   "ath_market_cap": 13904.472969470104,
+   "complete": false,
+   "created_timestamp": 1795903263000,
+   "twitter": "https://x.com/TraceOnSoll/status/2126797722757812465?a=sux7LmWl4xPBU-s6z1A&s=20"
+  }
+ ],
+ "~30m old": [
+  {
+   "mint": "Ap6EJuMdhmREfoZhYEZFxKaNdbv17kuFKVjjPMfGTZjy",
+   "symbol": "KarenBench",
+   "usd_market_cap": 2062.8525829814243,
+   "ath_market_cap": 28103.935908923908,
+   "complete": false,
+   "created_timestamp": 1795902859000,
+   "twitter": "https://x.com/K1rajj/status/2126796856974029253"
+  },
+  {
+   "mint": "HDq5ApSyCEAKix1DidPwymsYkd8aXckMHcvqQtJspump",
+   "symbol": "OCB",
+   "usd_market_cap": 499.28024931473465,
+   "ath_market_cap": 2014.4677780327283,
+   "complete": false,
+   "created_timestamp": 1795902859000,
+   "twitter": "https://x.com/chain_broker/status/2023427150767137000?a=i0hmyusic2BmTKvawd4&s=20"
+  },
+  {
+   "mint": "Gr86ocivqrF5DqGoXZuv7Ui6RfwJMGfE1x9CP6vRpump",
+   "symbol": "SI",
+   "usd_market_cap": 2070.0808973678095,
+   "ath_market_cap": 13396.294019490708,
+   "complete": false,
+   "created_timestamp": 1795902854000,
+   "twitter": "https://x.com/SantaInuonPF"
+  },
+  {
+   "mint": "HLnG45knT7RMXyo5AuxXc4JMFrsbn5H8aHfKPEZvpump",
+   "symbol": "MWAR",
+   "usd_market_cap": 1962.721343798136,
+   "ath_market_cap": 7369.727874119932,
+   "complete": false,
+   "created_timestamp": 1795902852000,
+   "twitter": "https://x.com/i/status/2126795897246028211"
+  },
+  {
+   "mint": "FTqNmN9wg1Qj6X6g7dabhoyeKhveugift6Co6aEZpump",
+   "symbol": "SATINU",
+   "usd_market_cap": 65.30200175523673,
+   "ath_market_cap": 2651.0500031998704,
+   "complete": false,
+   "created_timestamp": 1795902851000,
+   "twitter": null
+  },
+  {
+   "mint": "Gi7nw3gPFewqFa6dCdQxwYdpBmphmPuzoyxvoyWYpump",
+   "symbol": "MONY",
+   "usd_market_cap": 2238.430381671379,
+   "ath_market_cap": 2862.8084095597865,
+   "complete": false,
+   "created_timestamp": 1795902851000,
+   "twitter": null
+  },
+  {
+   "mint": "2TuuBZgDygKePAn9Z5quw2X35RbVYanGiZSou9oJpump",
+   "symbol": "FHC",
+   "usd_market_cap": 2355.9417039089576,
+   "ath_market_cap": 2433.3402951705684,
+   "complete": false,
+   "created_timestamp": 1795902850000,
+   "twitter": null
+  },
+  {
+   "mint": "5teF6FwUu78qAkdEugBtW8mMRozEbv9vAFQnFxwYpump",
+   "symbol": "RICKMAS",
+   "usd_market_cap": 1962.7213422933835,
+   "ath_market_cap": 1997.0436470409309,
+   "complete": false,
+   "created_timestamp": 1795902850000,
+   "twitter": null
+  },
+  {
+   "mint": "74MqhsdKrkYwJaGmbcHvKdYUJscDx5HxY9SeVtE6pump",
+   "symbol": "kittylick",
+   "usd_market_cap": 2906.467284955981,
+   "ath_market_cap": 2925.390252013262,
+   "complete": false,
+   "created_timestamp": 1795902850000,
+   "twitter": null
+  },
+  {
+   "mint": "CeRhgSzh1LZzrxHvuSLBCrWFNHe8haiChe4dPB5mpump",
+   "symbol": "$MFRG",
+   "usd_market_cap": 982.3724248952798,
+   "ath_market_cap": 5514.509018739684,
+   "complete": false,
+   "created_timestamp": 1795902849000,
+   "twitter": null
+  },
+  {
+   "mint": "5yMUpxzt3CjWrq4pA1h2T1tw6mjpPerrybw6UV3spump",
+   "symbol": "TRUMP",
+   "usd_market_cap": 40.186106084353106,
+   "ath_market_cap": 4922.687625585751,
+   "complete": false,
+   "created_timestamp": 1795902844000,
+   "twitter": null
+  },
+  {
+   "mint": "D7GtAmQpKDJFW96brtHCraC7kV34dfcPqtYCbdPifNUn",
+   "symbol": "KarenBench",
+   "usd_market_cap": 1963.7893756479389,
+   "ath_market_cap": 2235.600805837186,
+   "complete": false,
+   "created_timestamp": 1795902843000,
+   "twitter": null
+  },
+  {
+   "mint": "4iZhSpQyJxqo6btsjpW4fA12JtGj9GzC47ZCnPE9pump",
+   "symbol": "Niles",
+   "usd_market_cap": 1963.1407271301443,
+   "ath_market_cap": 2047.821915852953,
+   "complete": false,
+   "created_timestamp": 1795902840000,
+   "twitter": "https://x.com/gentledev3312/status/2126796503234629641"
+  },
+  {
+   "mint": "BE3oKwGPNaXDDh84ux1xWPDxRsPxPjgcGnapjXUipump",
+   "symbol": "$DOC",
+   "usd_market_cap": 2477.276038048088,
+   "ath_market_cap": 2843.901760522975,
+   "complete": false,
+   "created_timestamp": 1795902839000,
+   "twitter": null
+  },
+  {
+   "mint": "9tb8iJ6BNb4cq3tzNYa8vAd6UjsH3ceyRBX2rW19pump",
+   "symbol": "OCB",
+   "usd_market_cap": 4119.532579700536,
+   "ath_market_cap": 4170.938393158459,
+   "complete": false,
+   "created_timestamp": 1795902839000,
+   "twitter": "https://x.com/chain_broker/status/2023427150767137000?a=i0hmyusic2BmTKvawd4&s=20"
+  },
+  {
+   "mint": "H9nvMnTpr2zi1AXZNrvd3FTpUQpnzgQX8Anh6Nr1pump",
+   "symbol": "DICE",
+   "usd_market_cap": 23.64183419503349,
+   "ath_market_cap": 8043.038657321537,
+   "complete": false,
+   "created_timestamp": 1795902838000,
+   "twitter": null
+  },
+  {
+   "mint": "GjVRkvpT5uir2Cg1KsBoC5mHkTbmsSr2kqbfAJimpump",
+   "symbol": "$HISTORY",
+   "usd_market_cap": 4.854236751053222,
+   "ath_market_cap": 2368.427528059731,
+   "complete": false,
+   "created_timestamp": 1795902838000,
+   "twitter": null
+  },
+  {
+   "mint": "GbCaMquMcjh2KpSpLuTjsBsk6N63mX1xLPT39eAJpump",
+   "symbol": "BetOnBlak",
+   "usd_market_cap": 1774.4237584833693,
+   "ath_market_cap": 2325.4728597652056,
+   "complete": false,
+   "created_timestamp": 1795902836000,
+   "twitter": null
+  },
+  {
+   "mint": "9E8NadsmHPJQJWU4GLNFxMpfwqiqdfGT25ZGU2HEpump",
+   "symbol": "ELIZABETH",
+   "usd_market_cap": 720.4159827280877,
+   "ath_market_cap": 2228.1494886101395,
+   "complete": false,
+   "created_timestamp": 1795902836000,
+   "twitter": null
+  },
+  {
+   "mint": "FnM5LsnmFow9tCSL7hkAcBG6TN1yzjQJdE4v1HVgpump",
+   "symbol": "MWAR",
+   "usd_market_cap": 1963.649583233297,
+   "ath_market_cap": 7593.116068159039,
+   "complete": false,
+   "created_timestamp": 1795902833000,
+   "twitter": "https://x.com/i/status/2126795897246028211"
+  },
+  {
+   "mint": "CEbuDTdG2o9fS46w8VSvcQV6LbBdNxU8qqtdKVSnpump",
+   "symbol": "MWAR",
+   "usd_market_cap": 1962.4474082922193,
+   "ath_market_cap": 6011.461094153697,
+   "complete": false,
+   "created_timestamp": 1795902824000,
+   "twitter": "https://x.com/i/status/2126795897246028211"
+  },
+  {
+   "mint": "EWiUB8wAMCtBJCPvmAkmgYZKTsJY6ZEDSyw5BzhTpump",
+   "symbol": "KarnBench",
+   "usd_market_cap": 1968.0161950682077,
+   "ath_market_cap": 6264.049127846561,
+   "complete": false,
+   "created_timestamp": 1795902823000,
+   "twitter": "https://x.com/_rise/status/2126796657735967073?a=sfdr91jOTKMWZLa3-iM&s=46"
+  },
+  {
+   "mint": "2NLo3FTXuQ5xUGBAxYTGKkLZ1Wz47qVhKsP3eaTfpump",
+   "symbol": "$YBA",
+   "usd_market_cap": 2148.7326851236767,
+   "ath_market_cap": 2155.217431761577,
+   "complete": false,
+   "created_timestamp": 1795902820000,
+   "twitter": null
+  },
+  {
+   "mint": "8MBXgd1wBKfDfG5mrTsTnxLe56P8jjwhaDHUiqxPK3qv",
+   "symbol": "OSIRISCOIN",
+   "usd_market_cap": 1962.7213420971111,
+   "ath_market_cap": 1971.1759623971336,
+   "complete": false,
+   "created_timestamp": 1795902817000,
+   "twitter": "https://x.com/DrPlaceboSOL"
+  },
+  {
+   "mint": "5CxNwV5fs6NS8AZDD9sJRFyFoQDoveGBFj4MUswcpump",
+   "symbol": "MWAR",
+   "usd_market_cap": 1963.1407273918967,
+   "ath_market_cap": 6076.437872355859,
+   "complete": false,
+   "created_timestamp": 1795902816000,
+   "twitter": "https://x.com/i/status/2126795897246028211"
+  },
+  {
+   "mint": "ATNd5DeRGoMCmtcdhy9gBXJv4ch3T1Hf1Yqopgc4pump",
+   "symbol": "$LA BEAST",
+   "usd_market_cap": 14.991343302287026,
+   "ath_market_cap": 2872.757881662661,
+   "complete": false,
+   "created_timestamp": 1795902815000,
+   "twitter": null
+  },
+  {
+   "mint": "D8RjdVvoVywpUvuEJznBUtCW4rEeU98XZEJqcQZspump",
+   "symbol": "Bench",
+   "usd_market_cap": 533.4889261517474,
+   "ath_market_cap": 3125.1347193848487,
+   "complete": false,
+   "created_timestamp": 1795902813000,
+   "twitter": null
+  },
+  {
+   "mint": "7UAd49H2mWKA9KBdEkiwSKDhB3XjZEtK6CK62bupump",
+   "symbol": "DIAMOND",
+   "usd_market_cap": 10530.322387258506,
+   "ath_market_cap": 19159.879278827055,
+   "complete": false,
+   "created_timestamp": 1795902808000,
+   "twitter": "https://x.com/diamonddotxyz"
+  },
+  {
+   "mint": "5oBb3MV6yvNcfChfRBiGcYSrTeRV3P3PUd38Utqtpump",
+   "symbol": "KarenBench",
+   "usd_market_cap": 2018.8916721773587,
+   "ath_market_cap": 2646.7036156365284,
+   "complete": false,
+   "created_timestamp": 1795902806000,
+   "twitter": "https://x.com/KarenBenchmark/status/2126796060555145274"
+  },
+  {
+   "mint": "CZqCnBJoKEVmQcPekuKggtJK1znQKB97kmd7ULeYpump",
+   "symbol": "dogbaton",
+   "usd_market_cap": 488.97351156366784,
+   "ath_market_cap": 2309.7990635301417,
+   "complete": false,
+   "created_timestamp": 1795902803000,
+   "twitter": null
+  },
+  {
+   "mint": "8ZhjTj8ZmixGf948RTcgcjgJ8vyUFvUMpKCTeBsJpump",
+   "symbol": "CAT",
+   "usd_market_cap": 1962.4417521623393,
+   "ath_market_cap": 1975.384448900341,
+   "complete": false,
+   "created_timestamp": 1795902803000,
+   "twitter": "https://x.com/lickonsolana"
+  },
+  {
+   "mint": "D3q3K8xeinb5PW3EXXn4FieGZ4zWthFuAbkcjcBNpump",
+   "symbol": "GothMommy",
+   "usd_market_cap": 170.38733340752228,
+   "ath_market_cap": 2334.467262107539,
+   "complete": false,
+   "created_timestamp": 1795902801000,
+   "twitter": null
+  },
+  {
+   "mint": "7YaRE7ZcF1DWUtQDP5iAPQnT1aKbMpbNzscDj171pump",
+   "symbol": "ElonBench",
+   "usd_market_cap": 3077.1262031606498,
+   "ath_market_cap": 3108.726438281951,
+   "complete": false,
+   "created_timestamp": 1795902801000,
+   "twitter": null
+  },
+  {
+   "mint": "28iAkWcadEJ2cJiUGuGkiKFg2VN7mgofCVJX6Qu7komz",
+   "symbol": "CROCS",
+   "usd_market_cap": 1963.5601150431241,
+   "ath_market_cap": 3634.248781042414,
+   "complete": false,
+   "created_timestamp": 1795902800000,
+   "twitter": "https://x.com/Noorii__5/status/2126796125977858316"
+  },
+  {
+   "mint": "BWAVySSRJswH5bLTuJQbHEEJfXKowQkm73c4SgTPpump",
+   "symbol": "NN",
+   "usd_market_cap": 42.737710361706355,
+   "ath_market_cap": 2383.262486119788,
+   "complete": false,
+   "created_timestamp": 1795902799000,
+   "twitter": null
+  },
+  {
+   "mint": "BQGWELy3ndosKY8d8T6dCo5wACdDTngMvUTpLWMspump",
+   "symbol": "HAHA",
+   "usd_market_cap": 1973.4733318219837,
+   "ath_market_cap": 2030.0256840290824,
+   "complete": false,
+   "created_timestamp": 1795902796356,
+   "twitter": null
+  },
+  {
+   "mint": "BYjfWwyaP4PMpxyLdc4ysqcSFpdr2ZncdUB1DgVupump",
+   "symbol": "Emas",
+   "usd_market_cap": 3143.759188028308,
+   "ath_market_cap": 3150.4473059825305,
+   "complete": false,
+   "created_timestamp": 1795902796000,
+   "twitter": "https://x.com/elonmusk/status/2125797463047258119?a=HEGUMyLW8BgCp5rWH10&s=19"
+  },
+  {
+   "mint": "9p3FJKXD4q8AjiMJG4RsoELHhVcmfDnGSGf17uvbpump",
+   "symbol": "MWAR",
+   "usd_market_cap": 1965.6834540608945,
+   "ath_market_cap": 8060.249693497614,
+   "complete": false,
+   "created_timestamp": 1795902794000,
+   "twitter": "https://x.com/i/status/2126795897246028211"
+  },
+  {
+   "mint": "8ZQq7PbH4dZTxWr1qnTcRVL9ED6wU2Py1TwCRwobpump",
+   "symbol": "MCH",
+   "usd_market_cap": 122.21184429269748,
+   "ath_market_cap": 3291.883852953952,
+   "complete": false,
+   "created_timestamp": 1795902792000,
+   "twitter": null
+  },
+  {
+   "mint": "7wuqY67mg9ogMH4S1eciKrtVHGQuyUuTY7Az37LPpump",
+   "symbol": "teamtige",
+   "usd_market_cap": 1962.0008725761177,
+   "ath_market_cap": 1989.179335809912,
+   "complete": false,
+   "created_timestamp": 1795902787000,
+   "twitter": null
+  },
+  {
+   "mint": "CeiQornbHJ782JF4GVRb2Bq2MJHM42mW8GgrLAPWpump",
+   "symbol": "NN",
+   "usd_market_cap": 3093.232291851136,
+   "ath_market_cap": 3113.3689299021057,
+   "complete": false,
+   "created_timestamp": 1795902786000,
+   "twitter": null
+  },
+  {
+   "mint": "6kUtErGsjcpPBzLRDJ5L86n2WVkou9mzenssArpikHdU",
+   "symbol": "CERBERUSCO",
+   "usd_market_cap": 1963.2805219666564,
+   "ath_market_cap": 1989.2968757854621,
+   "complete": false,
+   "created_timestamp": 1795902785000,
+   "twitter": "https://x.com/DrPlaceboSOL"
+  },
+  {
+   "mint": "9MrsZM8yuBi1QaAVtDxgXgwfxqMnbxJR5fcaarrXpump",
+   "symbol": "ch",
+   "usd_market_cap": 4.586390214604075,
+   "ath_market_cap": 1977.5818664320702,
+   "complete": false,
+   "created_timestamp": 1795902784000,
+   "twitter": null
+  },
+  {
+   "mint": "CssjANbj2KYZGSk1HKVvn49KdV9ofEAU9y2SXMiWnHfK",
+   "symbol": " ",
+   "usd_market_cap": 1963.280522228425,
+   "ath_market_cap": 3848.029822926362,
+   "complete": false,
+   "created_timestamp": 1795902784000,
+   "twitter": "https://x.com/tszzl/status/2126796361454526559"
+  },
+  {
+   "mint": "CGhVPt5TjivL7QiSQr1gmF4C2H9oWzWY5Uney8aCpump",
+   "symbol": "OCB",
+   "usd_market_cap": 473.7524630852388,
+   "ath_market_cap": 2015.3961379694297,
+   "complete": false,
+   "created_timestamp": 1795902783000,
+   "twitter": "https://x.com/chain_broker/status/2023427150767137000?a=i0hmyusic2BmTKvawd4&s=20"
+  },
+  {
+   "mint": "8zi9Fzp8Q82676a26rGARWX76LCbBiqJ1jHQSJAVpump",
+   "symbol": "MWAR",
+   "usd_market_cap": 1961.8548011558546,
+   "ath_market_cap": 6339.987548778605,
+   "complete": false,
+   "created_timestamp": 1795902782000,
+   "twitter": "https://x.com/i/status/2126795897246028211"
+  },
+  {
+   "mint": "63uUJN3VhS7qMr7esRDA8kokQzKbWCwi8Q4LP9Jmpump",
+   "symbol": "FERSPE",
+   "usd_market_cap": 84.9351154980288,
+   "ath_market_cap": 2227.6024683381647,
+   "complete": false,
+   "created_timestamp": 1795902782000,
+   "twitter": null
+  },
+  {
+   "mint": "4MfExt932XbBmgoPDyRC2qgF38YDEX1m5CrH6WLBm5MR",
+   "symbol": " ",
+   "usd_market_cap": 1964.6814747867377,
+   "ath_market_cap": 4526.8032479600815,
+   "complete": false,
+   "created_timestamp": 1795902780000,
+   "twitter": "https://x.com/tszzl/status/2126796361454526559"
+  },
+  {
+   "mint": "CKQVSK7nYznsAW4tcXP2XGYBN6tDXsCEEt8NK8L8pump",
+   "symbol": "mmrich",
+   "usd_market_cap": 2393.8736289442795,
+   "ath_market_cap": 4846.925605918458,
+   "complete": false,
+   "created_timestamp": 1795902780000,
+   "twitter": null
+  },
+  {
+   "mint": "4Afv3Q7HffemJwWin63a4inRaG62uuVgJ7JCADeSpump",
+   "symbol": "Niles",
+   "usd_market_cap": 3409.4225223681697,
+   "ath_market_cap": 3930.7963698279964,
+   "complete": false,
+   "created_timestamp": 1795902778000,
+   "twitter": "https://x.com/gentledev3312/status/2126796503234629641"
+  }
+ ]
+}

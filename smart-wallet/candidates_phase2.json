@@ -1,0 +1,569 @@
+{
+ "window_utc": [
+  1796024100,
+  1796197200
+ ],
+ "filters": ">=15 sells, >=8 tokens, win>=55%, pnl>0, med_hold<=2h",
+ "candidates": [
+  {
+   "wallet": "sssssv2ivFNk1ogpBnEkcijSHzvib5vKfhiJMhRT2NT",
+   "sells": 336,
+   "win": 0.5714,
+   "pnl": 219.53,
+   "tokens": 24,
+   "med_hold_s": 500
+  },
+  {
+   "wallet": "94iQuYjVgTwGXxtM7ywfpzfLvx3gN4oQRuc9osRE2pEm",
+   "sells": 22,
+   "win": 0.5909,
+   "pnl": 216.61,
+   "tokens": 9,
+   "med_hold_s": 3
+  },
+  {
+   "wallet": "6d7yy8wuznxwQJ4yYZkKzWFgEc5zE39oKgLiocCLvAdy",
+   "sells": 24,
+   "win": 0.625,
+   "pnl": 189.53,
+   "tokens": 11,
+   "med_hold_s": 2954
+  },
+  {
+   "wallet": "5LDEr7TpTop2xJ1TnNG15KMawsbj4f8ZHByzEx8m1g9r",
+   "sells": 30,
+   "win": 0.7333,
+   "pnl": 171.51,
+   "tokens": 12,
+   "med_hold_s": 2216
+  },
+  {
+   "wallet": "DpjM7J6ivwU3aAhh7LoZVpDcFgM8Cuyy3HHzfzjZWzWB",
+   "sells": 16,
+   "win": 0.5625,
+   "pnl": 164.72,
+   "tokens": 9,
+   "med_hold_s": 1650
+  },
+  {
+   "wallet": "27woL3EtyiKxLxkD3FsjJo7ueUzoH3qCEchGB1yYEJ6H",
+   "sells": 55,
+   "win": 0.8545,
+   "pnl": 163.66,
+   "tokens": 11,
+   "med_hold_s": 4048
+  },
+  {
+   "wallet": "GevJp3ciugsmBWmQkgPrT2GGXb7eFRBECBMp6QHbtEeQ",
+   "sells": 20,
+   "win": 0.65,
+   "pnl": 128.17,
+   "tokens": 10,
+   "med_hold_s": 1807
+  },
+  {
+   "wallet": "nnnahsyRCt7MiHC4CcJkRpfMxC1pGEtWHFyrR7Tt6hr",
+   "sells": 27,
+   "win": 0.6667,
+   "pnl": 127.64,
+   "tokens": 14,
+   "med_hold_s": 7
+  },
+  {
+   "wallet": "nQEqsdvAymSR5mgG9NKbJL8HCkgRnxPLmrCN5q7awR2",
+   "sells": 38,
+   "win": 0.7632,
+   "pnl": 117.48,
+   "tokens": 19,
+   "med_hold_s": 1689
+  },
+  {
+   "wallet": "4AFAUcHL7NoHKJkkRNc7j1jfyW83hPdGknXS7cZPcwFE",
+   "sells": 25,
+   "win": 0.76,
+   "pnl": 113.48,
+   "tokens": 18,
+   "med_hold_s": 5521
+  },
+  {
+   "wallet": "Grozoe2Lk9yu7kWPcCMuWEbrnuBYseBExkYAuHPRJUdJ",
+   "sells": 39,
+   "win": 0.6154,
+   "pnl": 100.73,
+   "tokens": 31,
+   "med_hold_s": 9
+  },
+  {
+   "wallet": "C2vVrgQQjFD6muoo8GmoDTTYB3x4MR9vx15bKbnJf8HF",
+   "sells": 142,
+   "win": 0.8521,
+   "pnl": 96.2,
+   "tokens": 13,
+   "med_hold_s": 4512
+  },
+  {
+   "wallet": "GsdhG1MLjJCXRyxwzJDGGKA6vnFDsiacAeXhC1dsNPaJ",
+   "sells": 43,
+   "win": 0.7907,
+   "pnl": 93.46,
+   "tokens": 10,
+   "med_hold_s": 6268
+  },
+  {
+   "wallet": "8yYMhuYo1LzgCmeeg3vRkhRtJ8xFC7v7S4ufABtQXjS3",
+   "sells": 23,
+   "win": 0.6087,
+   "pnl": 86.14,
+   "tokens": 20,
+   "med_hold_s": 3
+  },
+  {
+   "wallet": "7rq4Rmsr8aNV7MQyXFLfYmV63ZicnnHuQQaWZWjbsxyA",
+   "sells": 122,
+   "win": 0.5656,
+   "pnl": 85.76,
+   "tokens": 20,
+   "med_hold_s": 908
+  },
+  {
+   "wallet": "9uGsPcu2a2hJ8XE7U1iqsof54GVTDBjMRoksLRGvTEzQ",
+   "sells": 162,
+   "win": 0.7778,
+   "pnl": 85.19,
+   "tokens": 19,
+   "med_hold_s": 3768
+  },
+  {
+   "wallet": "GxhMzqiA6T3Hauh4uQWYBEaxHsKhXGpa9pcj4UZcbt7c",
+   "sells": 30,
+   "win": 0.7333,
+   "pnl": 76.95,
+   "tokens": 25,
+   "med_hold_s": 2
+  },
+  {
+   "wallet": "BiwTzvcHwAoHgJo6dWTnknUWGyJhVgZfqAy7eCEoBeJo",
+   "sells": 28,
+   "win": 0.7857,
+   "pnl": 75.48,
+   "tokens": 8,
+   "med_hold_s": 3608
+  },
+  {
+   "wallet": "Luckywzbt7nYBhmEZLnzqAsQmRE8bMmgyduxsP5kktR",
+   "sells": 230,
+   "win": 0.8043,
+   "pnl": 71.4,
+   "tokens": 18,
+   "med_hold_s": 4179
+  },
+  {
+   "wallet": "EmAvjuW9Va1q3Ez75rW1smhaBsnh6nQfo3S8dxKDrPBy",
+   "sells": 18,
+   "win": 0.7222,
+   "pnl": 71.09,
+   "tokens": 18,
+   "med_hold_s": 4
+  },
+  {
+   "wallet": "13bEQbWhZsrTmiY9Gg6jbasoyXNq1LxCoysraVcrKK6",
+   "sells": 80,
+   "win": 0.575,
+   "pnl": 70.2,
+   "tokens": 51,
+   "med_hold_s": 10
+  },
+  {
+   "wallet": "FgczHZFYRYwJ4fzyAkXWFwLjcg82tz67wV6uq7LDfprX",
+   "sells": 425,
+   "win": 0.6494,
+   "pnl": 62.15,
+   "tokens": 9,
+   "med_hold_s": 5763
+  },
+  {
+   "wallet": "743wxXzAE5asUoboQ7YYzmGQwE3kf7b3Rf7rDq6NxLb4",
+   "sells": 36,
+   "win": 0.5556,
+   "pnl": 60.48,
+   "tokens": 12,
+   "med_hold_s": 17
+  },
+  {
+   "wallet": "CCV2AiH6WfE7fGePxqoE663yH5pujkWWhwDYwLdvahAm",
+   "sells": 74,
+   "win": 0.5946,
+   "pnl": 52.7,
+   "tokens": 10,
+   "med_hold_s": 3607
+  },
+  {
+   "wallet": "Cf4dxUu7kbQmYQ62RL47iSr7MfYuft7CUpKK6AfojEod",
+   "sells": 70,
+   "win": 0.6,
+   "pnl": 50.84,
+   "tokens": 13,
+   "med_hold_s": 207
+  },
+  {
+   "wallet": "2NUMEzNh4mFjZpzMwBqyyzoQLimbPZvpo3ksrJLM2rk3",
+   "sells": 18,
+   "win": 0.5556,
+   "pnl": 49.13,
+   "tokens": 17,
+   "med_hold_s": 4
+  },
+  {
+   "wallet": "4QNpcEDG9kzL4uaa4fNqBDJMdJHWSyS5KEt9qo8TXNQk",
+   "sells": 52,
+   "win": 0.5962,
+   "pnl": 46.5,
+   "tokens": 10,
+   "med_hold_s": 60
+  },
+  {
+   "wallet": "FxPeUcKhAst5dTyELKk7aMHKLLP1BCxw6eynCKRQJfzx",
+   "sells": 47,
+   "win": 0.617,
+   "pnl": 40.17,
+   "tokens": 30,
+   "med_hold_s": 8
+  },
+  {
+   "wallet": "GYCtYscM5ZhJ2XwkhMkitKJPGwndEeiNc3L1Vr59reTu",
+   "sells": 16,
+   "win": 0.5625,
+   "pnl": 36.05,
+   "tokens": 14,
+   "med_hold_s": 2
+  },
+  {
+   "wallet": "J9k6JCLG3PyvxFw7gDvBXNKMPsWHxRyo5qXKrj8WFsry",
+   "sells": 16,
+   "win": 0.625,
+   "pnl": 30.61,
+   "tokens": 8,
+   "med_hold_s": 1479
+  },
+  {
+   "wallet": "HJJ9T6rQfmu4VaJWP9pk28MmKtZu4rBpi2fWjDW7VRe3",
+   "sells": 32,
+   "win": 0.5625,
+   "pnl": 29.77,
+   "tokens": 13,
+   "med_hold_s": 2728
+  },
+  {
+   "wallet": "A41pJk9z6K3vPi43iK5vaZkBATprminxHRGN6RdrGKXH",
+   "sells": 23,
+   "win": 0.6957,
+   "pnl": 28.53,
+   "tokens": 12,
+   "med_hold_s": 4
+  },
+  {
+   "wallet": "CiTuTZhG4hKpGcxJVwvcLr9ELdUE9g7uLU83VUdJTbCw",
+   "sells": 27,
+   "win": 0.5926,
+   "pnl": 27.9,
+   "tokens": 10,
+   "med_hold_s": 5958
+  },
+  {
+   "wallet": "54KNM2FhvMZNFg4FR1vaiUEykj6ddGjCJEF1egD2gTkM",
+   "sells": 18,
+   "win": 0.5556,
+   "pnl": 26.18,
+   "tokens": 8,
+   "med_hold_s": 19
+  },
+  {
+   "wallet": "4vgKuiktnNfXsoa9YTCUz9fRpfYDpDko4cBG15nkqazo",
+   "sells": 24,
+   "win": 0.5833,
+   "pnl": 25.15,
+   "tokens": 8,
+   "med_hold_s": 29
+  },
+  {
+   "wallet": "7bD9Ffz3qMSctTnhTjMu2TcgULVP2DRrrnDPR72iRUAb",
+   "sells": 30,
+   "win": 0.5667,
+   "pnl": 23.05,
+   "tokens": 11,
+   "med_hold_s": 1490
+  },
+  {
+   "wallet": "7jDuyqqTqp6pvbN9QPKxCMGk5r5FZMLHuL3cVM3RC776",
+   "sells": 28,
+   "win": 0.7857,
+   "pnl": 22.44,
+   "tokens": 8,
+   "med_hold_s": 1959
+  },
+  {
+   "wallet": "55mX9tbeNC6UDo6KLknzgBq7kNVpH4SWKxsAcw6c3emR",
+   "sells": 21,
+   "win": 0.7619,
+   "pnl": 19.54,
+   "tokens": 10,
+   "med_hold_s": 4
+  },
+  {
+   "wallet": "5xoQ3xNqvyaB995HK8ktiGFRbCj6wk9Y9iZAGL4tQWCT",
+   "sells": 18,
+   "win": 0.5556,
+   "pnl": 17.55,
+   "tokens": 11,
+   "med_hold_s": 4152
+  },
+  {
+   "wallet": "HTbmNcdJZeMxfRdzw7BGYAC5FbeCapxqyPrRWkEFVpFX",
+   "sells": 16,
+   "win": 0.625,
+   "pnl": 17.13,
+   "tokens": 10,
+   "med_hold_s": 5
+  },
+  {
+   "wallet": "77wS9zZHJ57AXR2QvkX8Fu8iqUPBbYvUnJ2irb36QyTG",
+   "sells": 23,
+   "win": 0.5652,
+   "pnl": 16.95,
+   "tokens": 19,
+   "med_hold_s": 7
+  },
+  {
+   "wallet": "J6YEG5cmN3jbDy2BhMmvE59h9Ar8t84A9uYa5R5icKix",
+   "sells": 40,
+   "win": 0.575,
+   "pnl": 15.9,
+   "tokens": 32,
+   "med_hold_s": 4
+  },
+  {
+   "wallet": "7RVBUXG2eP2zYCWbMyYM3bxikEgsn85NYyaDFBUsMkFe",
+   "sells": 35,
+   "win": 0.6,
+   "pnl": 14.27,
+   "tokens": 12,
+   "med_hold_s": 1030
+  },
+  {
+   "wallet": "G3wduAjRKB1dnjGCEEqwNtRKodeKJ4VBDbbiG5HfLLMB",
+   "sells": 79,
+   "win": 0.8481,
+   "pnl": 12.39,
+   "tokens": 8,
+   "med_hold_s": 2327
+  },
+  {
+   "wallet": "6zuGQPcT9HGWGCVnwk5WockTDCjbJrumFbWL4713M8Xx",
+   "sells": 22,
+   "win": 0.6364,
+   "pnl": 11.94,
+   "tokens": 9,
+   "med_hold_s": 4032
+  },
+  {
+   "wallet": "8LXB6CBnA22oA6e6KANaTXgD1zKHi5mfrTQvzsTVY4dE",
+   "sells": 41,
+   "win": 0.561,
+   "pnl": 11.08,
+   "tokens": 11,
+   "med_hold_s": 1880
+  },
+  {
+   "wallet": "6hEnYQrLDVg7h9mYd6NVBwDh3qd7FuZbMaKBntwkx4Sd",
+   "sells": 39,
+   "win": 0.6154,
+   "pnl": 10.69,
+   "tokens": 8,
+   "med_hold_s": 4688
+  },
+  {
+   "wallet": "BACKsEEY2z3fMk33h7jtEDnVdE3gsqAnP8U1QQsYoTki",
+   "sells": 158,
+   "win": 0.7658,
+   "pnl": 9.56,
+   "tokens": 13,
+   "med_hold_s": 5518
+  },
+  {
+   "wallet": "5Y95Cm2EqSgkr94cxf7VXGnSFjfLx6yg86wH52RcKNRT",
+   "sells": 24,
+   "win": 0.9167,
+   "pnl": 9.5,
+   "tokens": 9,
+   "med_hold_s": 2
+  },
+  {
+   "wallet": "3xysgsPw8pfR7cAdpomjbxTSfaxsKwqcDg1AFBMfcjSf",
+   "sells": 41,
+   "win": 0.6585,
+   "pnl": 8.86,
+   "tokens": 11,
+   "med_hold_s": 324
+  },
+  {
+   "wallet": "J9E7jKgHsi1vubSwwi7qUXtD5hXNnHxpJDx4y7DAs5AL",
+   "sells": 43,
+   "win": 0.814,
+   "pnl": 8.1,
+   "tokens": 8,
+   "med_hold_s": 6
+  },
+  {
+   "wallet": "9bnjQnxiDjFmb4YdU4sFLsE13X4Po4PJowv8XZFj3sfR",
+   "sells": 23,
+   "win": 0.8261,
+   "pnl": 7.45,
+   "tokens": 8,
+   "med_hold_s": 4656
+  },
+  {
+   "wallet": "5w8xtjc649Z628jVvJkwQE5p9aMhV2cUSWr8RVV9BieU",
+   "sells": 19,
+   "win": 0.8421,
+   "pnl": 6.8,
+   "tokens": 10,
+   "med_hold_s": 2
+  },
+  {
+   "wallet": "3QoRY1yiQCrdWZGKGZCrETHKXzcbjUhxzJYXXirbtcY2",
+   "sells": 37,
+   "win": 0.5676,
+   "pnl": 6.15,
+   "tokens": 16,
+   "med_hold_s": 5
+  },
+  {
+   "wallet": "GxRPtXW6vGHABiweQRrqBkU3sJ1b1sZWxDRv6E48EekF",
+   "sells": 26,
+   "win": 0.6154,
+   "pnl": 5.35,
+   "tokens": 12,
+   "med_hold_s": 2969
+  },
+  {
+   "wallet": "8VFicuFyKSSQ2SMsKEExLGq8461tTXpgYkFLYLb1BbP9",
+   "sells": 27,
+   "win": 0.6296,
+   "pnl": 4.73,
+   "tokens": 8,
+   "med_hold_s": 901
+  },
+  {
+   "wallet": "E4ZEE5aNYM2TqKuu6XSviQokWVtjcp9S2iN5rqhpHvnQ",
+   "sells": 16,
+   "win": 0.5625,
+   "pnl": 4.0,
+   "tokens": 12,
+   "med_hold_s": 1348
+  },
+  {
+   "wallet": "HvStUKgZ4XvSzaGhGqW8L7Qh7gGHxaoeaFs57NyQJQ3g",
+   "sells": 15,
+   "win": 0.7333,
+   "pnl": 3.62,
+   "tokens": 8,
+   "med_hold_s": 1959
+  },
+  {
+   "wallet": "9THpNmXRkwHLzZmYc892HVLANDaBcmu1ZqZqVypaWppz",
+   "sells": 24,
+   "win": 0.5833,
+   "pnl": 2.96,
+   "tokens": 13,
+   "med_hold_s": 2053
+  },
+  {
+   "wallet": "HRJohiMjAkT7XE9HN7co6M8MyhknQFpeiuVLt3HrfFmL",
+   "sells": 17,
+   "win": 0.6471,
+   "pnl": 2.59,
+   "tokens": 8,
+   "med_hold_s": 5716
+  },
+  {
+   "wallet": "DEEPJncpRogVgPc4nfzDDDhdoJJsH47RavQK6MhgHi2w",
+   "sells": 245,
+   "win": 0.7306,
+   "pnl": 2.42,
+   "tokens": 8,
+   "med_hold_s": 4416
+  },
+  {
+   "wallet": "6YoKb8scwKyHYUe7f397coe8DBoquFYC3gmUL2Pisqrh",
+   "sells": 116,
+   "win": 0.75,
+   "pnl": 1.96,
+   "tokens": 8,
+   "med_hold_s": 2983
+  },
+  {
+   "wallet": "GRDBKj4zpGNJsYa9gMALKBXeepD1f1YxPgxVw7Fhwdg9",
+   "sells": 115,
+   "win": 0.6087,
+   "pnl": 1.9,
+   "tokens": 15,
+   "med_hold_s": 10
+  },
+  {
+   "wallet": "AZBYepAetByivDKSu51bLwH384D6LfNLHgdyCP94ngEA",
+   "sells": 103,
+   "win": 0.5728,
+   "pnl": 1.76,
+   "tokens": 22,
+   "med_hold_s": 2059
+  },
+  {
+   "wallet": "2damH5pQvUxNQsc9PqghNdxAhnAVJmmEPM6DAHt6c57K",
+   "sells": 32,
+   "win": 0.5938,
+   "pnl": 1.32,
+   "tokens": 16,
+   "med_hold_s": 2042
+  },
+  {
+   "wallet": "DZcyYa9aPRFnbkDPn3HYvfpiRH9GBz3EjTB5fLjk8Vge",
+   "sells": 30,
+   "win": 0.6,
+   "pnl": 0.89,
+   "tokens": 19,
+   "med_hold_s": 5677
+  },
+  {
+   "wallet": "2z2q5gk8TDgqCidzkXkyevXH1aDaVjWL8cQwoRbMF1Jq",
+   "sells": 15,
+   "win": 0.6,
+   "pnl": 0.53,
+   "tokens": 11,
+   "med_hold_s": 30
+  },
+  {
+   "wallet": "EFBJ7m8ofTa5LQ3ZE59SMvvRUmUNpvyCQdVxCuZkif5w",
+   "sells": 22,
+   "win": 0.5909,
+   "pnl": 0.52,
+   "tokens": 10,
+   "med_hold_s": 736
+  },
+  {
+   "wallet": "GmRCarmP8bKJcMGpCmYMJzwTk2eL5kXhdLBNQih6DwB6",
+   "sells": 20,
+   "win": 0.6,
+   "pnl": 0.03,
+   "tokens": 13,
+   "med_hold_s": 4281
+  },
+  {
+   "wallet": "GFZr2py1KqNfQK1DkKXo7gp1cRyNJAJCCB8zs9vRwbC",
+   "sells": 15,
+   "win": 0.6667,
+   "pnl": 0.01,
+   "tokens": 8,
+   "med_hold_s": 5825
+  }
+ ]
+}
