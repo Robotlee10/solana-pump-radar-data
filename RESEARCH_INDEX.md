@@ -44,8 +44,10 @@ wins), 2m lane net −$8,414.09 (2,531 lots, 34% wins), 5m lane net −$9,697.38
 Copying these wallets loses money at every delay. Do not trade this copy model
 live.
 
-## Not in this repo
+## The smart-wallet database
 
 The smart-wallet trade database (`wallet.sqlite3`, ~1.3 GB, 2,119,684 trades)
-exceeds GitHub's file-size limits and is not committed here. It is retained in
-Muse's workspace (`~/workspace/solana-smart-wallet-research/`).
+exceeds GitHub's single-file limit, so it is stored gzipped and split into
+90 MiB parts under `smart-wallet/db/`, with checksums and restore steps in
+`smart-wallet/db/README.md`. It is also retained in Muse's workspace
+(`~/workspace/solana-smart-wallet-research/`).
